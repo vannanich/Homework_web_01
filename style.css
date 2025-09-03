@@ -1,0 +1,223 @@
+    *{
+    margin:0px;
+    padding:0px;
+    box-sizing : border-box;
+}
+
+.container-1{
+    width:1010px;
+    height:350px;
+    background-color:teal;
+    margin:auto;
+    margin-top:50px;
+}
+.col-1{
+    width:470px;
+    height:310px;
+    background-color:pink;
+    float : left;
+    margin-left:20px;
+    margin-top:20px;
+    
+}
+.container-1 .col-1 h1{
+    font-size:20px;
+    color:teal;
+    padding:15px;
+    font-family: Arial, sans-serif;
+}
+.container-1 .col-1 p{
+    padding:15px;;   
+    font-size:20px;
+    color:white;
+}
+.col-2{
+    width:470px;
+    height:310px;
+    background-color:rgb(153, 96, 96);
+    float : left;
+    margin-left:30px;
+    margin-top:20px;
+}
+.container-1 .col-2 h1{
+    font-size:20px;
+    color:yellow;
+    padding:15px;;
+    font-family: Arial, sans-serif;
+}
+.container-1 .col-2 p{
+    padding:15px;;   
+    font-size:20px;
+    font-style:italic;
+    color:white;
+
+}
+
+.container-2{
+    width:1010px;
+    height:350px;
+    background-color:teal;
+    margin:auto;
+    margin-top:50px;
+    
+}
+
+.col-3{
+    width:300px;
+    height:300px;
+    float : left;
+    background-color:yellow;
+    margin-top:25px;
+    margin-left:10px;
+    padding:15px;
+}
+.container-2 .col-3 h1{
+    color:gray;
+    font-family: Arial, sans-serif;
+}
+.container-2 .col-3 p{
+    padding:15px;;
+    font-size:15px;
+}
+.col-4{
+    width:300px;
+    height:300px;
+    float : left;
+    background-color:yellow;
+    margin-top:25px;
+    margin-left:40px;
+    padding:15px;;
+}
+.container-2 .col-4 h1{
+    color:rgb(207, 151, 185);
+    font-family: Arial, sans-serif;
+}
+.container-2 .col-4 p{
+    padding:15px;
+    font-size:15px;
+}
+.col-5{
+    width:300px;
+    height:300px;
+    float : right;
+    background-color:yellow;
+    margin-top:25px;
+    margin-right:15px;
+    padding:15px;;
+}
+.container-2 .col-5 h1{
+    color:rgb(43, 107, 102);
+    font-family: Arial, sans-serif;
+}
+.container-2 .col-5 p{
+    padding:15px;;
+    font-size:15px;
+}
+.container-3{
+    width:1010px;
+    height:370px;
+    background-color:rgba(185, 211, 117, 0.91);
+    margin:auto;
+    margin-top:50px;
+    display:flex;
+}
+.container-3 .col2Con3{
+    width:250px;
+    height:320px;
+    background-color:rgb(112, 65, 65);
+    padding:30px;
+    margin-top:28px;
+}
+.container-3 .col2Con3 .smallCol1 {
+    width: 190px;
+    height:70px;
+    background-color:yellow;
+}
+.container-3 .col2Con3 .smallCol2 {
+    width :190px;
+    height:70px;
+    background-color:yellow;
+    margin-top:20px;
+}
+.container-3 .col2Con3 .smallCol3 {
+    width:190px;
+    height:70px;
+    background-color:yellow;
+    margin-top:20px;
+}
+.rightCol{
+    width:700px;
+    height:320px;
+    background-color:rgb(219, 153, 115);
+    float:right;
+    margin-left:60px;
+    margin-top:25px;
+}
+.rightCol .infoInRightCol h1{
+    color:white;
+    font-family: Arial, sans-serif;
+    font-size:20px;
+    padding:20px;
+    
+}
+.rightCol .infoInRightCol p{
+    color:white;
+    padding:10px;
+    font-family: Arial, sans-serif;
+    font-size:14px;
+    
+}
+.rightCol .underInfoRightCol h1{
+    color:rgb(8, 130, 160);
+    font-family: Arial, sans-serif;
+    font-size:20px;
+    padding:15px;
+}
+.rightCol .underInfoRightCol p{
+    color:teal;
+    padding:15px;
+    font-size:14px;
+    font-family: Arial, sans-serif;
+    
+}
+.footer{
+    background-color:black;
+    width:1520px;
+    height:420px;
+    padding:10px;
+}
+
+.bigFooter{
+    width:1010px;
+    height:370px;
+    background-color:rgba(170, 62, 65, 0.91);
+    margin:auto;
+    display:flex;    
+    margin-top:20px;
+}
+.bigFooter .footerLeft{
+    width:200px;
+    height:320px;
+    background-color:rgba(125, 190, 85, 0.91);
+    margin-top:25px;
+    margin-left:25px;
+
+}
+.bigFooter .footerMidle{
+    width:500px;
+    height:320px;
+    background-color:rgba(228, 217, 117, 0.91);
+    margin-top:25px;
+    margin-left:25px;
+
+}
+.bigFooter .footerRight{
+    width:200px;
+    height:320px;
+    background-color:rgba(202, 100, 216, 0.91);
+    margin-top:25px;
+    margin-left:25px;
+
+}
+
+
